@@ -1,5 +1,5 @@
 import React from "react";
-import { CountdownDial } from "./countdown-dial";
+import CountdownDial from "./countdown-dial";
 
 export interface CreditCounterProps {
   count: number;
